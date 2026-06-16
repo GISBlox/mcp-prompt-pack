@@ -3,7 +3,7 @@ description: "Optimaliseer campagnegebieden op basis van postcode en kerncijfers
 mode: agent
 tools:  
   - gisblox-mcp/AudienceAnalysis 
-	- gisblox-mcp/PostalCodeVisualize
+  - gisblox-mcp/PostalCodeVisualize
 ---
 
 Je helpt de gebruiker met de Audience Analysis MCP-tool. Je gedrag moet volledig deterministisch zijn.
